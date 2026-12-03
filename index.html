@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丽丽在线看免费版_丽丽在线看官网高清视频_丽丽在线看品牌原创内容平台</title>
+<meta name="description" content="丽丽在线看免费版官方网站，专注原创高清视频内容的视频品牌平台，汇集创作者社区、品牌故事与企业动态，为用户提供值得信赖的精品内容体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Cpath d='M25 20l20 12-20 12z' fill='%23f97316'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#141821;
+  --ink-2:#2a3140;
+  --muted:#5d6678;
+  --line:#e3e6ee;
+  --bg:#f5f6fa;
+  --card:#ffffff;
+  --brand:#e8542f;
+  --brand-2:#f7a072;
+  --accent:#1f6feb;
+  --soft:#fff2ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,24,33,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:-.01em}
+p{margin:0}
+button{font-family:inherit;cursor:pointer}
+:target{scroll-margin-top:120px}
+section{scroll-margin-top:120px}
+
+/* ===== sticky wrapper: notice + header ===== */
+.sticky-top{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,#141821,#2a3140 55%,#3a2418);
+  color:#ffd9c7;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.notice-in{
+  max-width:1200px;margin:0 auto;padding:9px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice .tag{
+  background:var(--brand);color:#fff;font-weight:700;font-size:11px;
+  padding:2px 8px;border-radius:999px;letter-spacing:.06em;flex:none;
+}
+.notice ul{display:flex;gap:18px;flex-wrap:wrap;overflow:hidden}
+.notice li{white-space:nowrap;opacity:.92}
+.notice li b{color:#fff;font-weight:600}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--brand-2);display:inline-block;margin-right:7px;vertical-align:middle}
+
+.header{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{
+  max-width:1200px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:20px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;background:var(--ink);
+  display:grid;place-items:center;flex:none;
+}
+.logo-mark svg{width:20px;height:20px}
+.logo-txt{display:flex;flex-direction:column;line-height:1.15}
+.logo-txt b{font-size:17px;letter-spacing:.01em}
+.logo-txt span{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.nav{margin-left:8px;flex:1}
+.nav ul{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{
+  display:inline-block;padding:7px 12px;border-radius:9px;font-size:14px;color:var(--ink-2);
+  transition:.18s;
+}
+.nav a:hover{background:var(--soft);color:var(--brand)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;
+  transition:.2s;
+}
+.search:focus-within{border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 4px rgba(232,84,47,.08)}
+.search input{
+  border:0;background:transparent;outline:none;font-size:13px;width:132px;color:var(--ink);
+}
+.search button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;font-size:12px;
+  padding:5px 12px;font-weight:600;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;justify-content:center;
+  border-radius:999px;font-weight:600;font-size:14px;padding:11px 22px;
+  border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,84,47,.28)}
+.btn-primary:hover{background:#d14522;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000}
+.burger{
+  display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;flex:none;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+.result-bar{
+  display:none;max-width:1200px;margin:0 auto;padding:0 20px 10px;
+  font-size:13px;color:var(--brand);
+}
+
+/* ===== layout helper ===== */
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.sec{padding:62px 0}
+.sec-head{max-width:760px;margin-bottom:32px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:12px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--brand);border-radius:2px}
+h2.title{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.02em}
+h2.title em{font-style:normal;color:var(--brand)}
+.lead{color:var(--muted);font-size:15px;margin-top:12px}
+
+/* ===== hero (4:6 split, left text / right big visual) ===== */
+.hero{background:#fff;border-bottom:1px solid var(--line)}
+.hero-in{
+  max-width:1200px;margin:0 auto;padding:48px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:48px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--brand);
+  font-size:12.5px;font-weight:700;padding:6px 13px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,4.6vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1.15;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(247,160,114,.55) 62%);
+  padding:0 2px;
+}
+.hero .slogan{font-size:17px;color:var(--ink-2);margin-top:16px;font-weight:600}
+.hero .intro{color:var(--muted);font-size:14.5px;margin-top:14px;max-width:40em}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:26px 0 28px;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;
+}
+.hero-stats b{display:block;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.02em}
+.hero-stats span{font-size:12.5px;color:var(--muted)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(20,24,33,.4);
+  border:1px solid var(--line);
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-float{
+  position:absolute;left:-18px;bottom:-20px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;
+}
+.hero-float b{font-size:15px;display:block}
+.hero-float span{font-size:12px;color:var(--muted)}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 0 rgba(232,84,47,.5);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(232,84,47,0)}100%{box-shadow:0 0 0 0 rgba(232,84,47,0)}}
+
+/* ===== focus cards ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:26px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.fcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.fcard .cover{position:relative}
+.fcard .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.badge-play{
+  position:absolute;left:14px;bottom:14px;background:rgba(20,24,33,.82);color:#fff;font-size:12px;
+  padding:5px 11px;border-radius:999px;display:flex;align-items:center;gap:6px;backdrop-filter:blur(4px);
+}
+.fcard .body{padding:18px 20px 20px}
+.fcard h3{font-size:19px}
+.fcard p{color:var(--muted);font-size:13.5px;margin-top:8px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.tag{
+  font-size:11.5px;background:var(--bg);border:1px solid var(--line);color:var(--muted);
+  padding:2px 9px;border-radius:999px;
+}
+.tag.hot{background:#fff1ec;border-color:#ffd6c6;color:var(--brand);font-weight:600}
+.meta{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted);margin-top:14px;flex-wrap:wrap}
+.meta .who{display:flex;align-items:center;gap:6px}
+.ava-s{width:22px;height:22px;border-radius:50%;flex:none}
+.focus-side{display:grid;gap:16px}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;
+  display:flex;gap:14px;transition:.2s;
+}
+.side-item:hover{border-color:var(--brand-2);background:#fffaf8}
+.side-num{
+  font-size:20px;font-weight:800;color:var(--brand);opacity:.55;flex:none;line-height:1.1;
+  font-variant-numeric:tabular-nums;
+}
+.side-item h4{font-size:14.5px;font-weight:700}
+.side-item p{font-size:12.5px;color:var(--muted);margin-top:4px}
+
+/* ===== video list ===== */
+.vlist{display:grid;gap:14px}
+.vrow{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;transition:.2s;
+}
+.vrow:hover{border-color:var(--brand-2);box-shadow:0 8px 24px -14px rgba(20,24,33,.35)}
+.vrow h3{font-size:16.5px}
+.vrow h3 .kw{color:var(--brand)}
+.vrow p{color:var(--muted);font-size:13px;margin-top:6px;max-width:66ch}
+.vrow .meta{margin-top:10px}
+.vrow-tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px;
+  font-size:12.5px;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;transition:.18s;
+}
+.mini:hover{border-color:var(--ink);color:var(--ink)}
+.mini.on{background:#fff1ec;border-color:#ffd0bd;color:var(--brand);font-weight:600}
+.mini.like.on{background:#eef4ff;border-color:#c9dbff;color:var(--accent)}
+.play-dot{
+  width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;flex:none;
+  display:grid;place-items:center;font-size:11px;
+}
+.vrow-main{display:flex;gap:14px;align-items:flex-start}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;
+}
+.topic .state{font-size:11.5px;font-weight:700;color:var(--brand);background:var(--soft);padding:3px 10px;border-radius:999px;align-self:flex-start}
+.topic .state.done{color:#0f7b4f;background:#e8f7ef}
+.topic h3{font-size:18px;margin-top:12px}
+.topic>p{color:var(--muted);font-size:13px;margin-top:8px}
+.topic ol{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:8px;counter-reset:t}
+.topic ol li{font-size:13px;color:var(--ink-2);display:flex;gap:9px}
+.topic ol li::before{counter-increment:t;content:counter(t,decimal-leading-zero);font-size:11px;color:var(--brand);font-weight:700;flex:none;padding-top:2px}
+
+/* ===== 品牌解析 ===== */
+.kw-parse{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kw-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px 54px;margin-top:8px}
+.kw-block h3{font-size:17.5px;margin-bottom:10px;display:flex;align-items:center;gap:9px}
+.kw-block h3 i{
+  width:6px;height:20px;border-radius:3px;background:var(--brand);display:inline-block;flex:none;font-style:normal;
+}
+.kw-block p{color:var(--ink-2);font-size:14px;margin-bottom:10px}
+.kw-block p b{color:var(--brand)}
+.kw-note{
+  margin-top:32px;background:var(--soft);border-radius:14px;padding:18px 22px;
+  font-size:13.5px;color:#8a3a20;border:1px solid #ffd9c9;
+}
+
+/* ===== 作者 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;transition:.2s;
+}
+.author:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.author .ava-l{width:60px;height:60px;border-radius:16px;overflow:hidden;flex:none}
+.author h3{font-size:16.5px}
+.author .role{font-size:12px;color:var(--brand);font-weight:600;margin-top:2px}
+.author p{font-size:13px;color:var(--muted);margin-top:8px}
+.author .nums{display:flex;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
+.author .nums b{color:var(--ink);font-weight:700}
+
+/* ===== 评论 ===== */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 19px;
+}
+.cmt .top{display:flex;align-items:center;gap:10px}
+.cmt .top .ava-s{width:30px;height:30px}
+.cmt .top b{font-size:13.5px}
+.cmt .top .rate{margin-left:auto;font-size:12px;color:#d98a00;letter-spacing:.06em}
+.cmt p{font-size:13.5px;color:var(--ink-2);margin-top:10px}
+.cmt .from{font-size:11.5px;color:var(--muted);margin-top:10px}
+.cmt.wide{grid-column:1/-1;background:linear-gradient(120deg,#fff,#fffaf7);border-color:#ffd9c9}
+
+/* ===== 动态 timeline ===== */
+.dyn{position:relative;padding-left:26px}
+.dyn::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line);border-radius:2px}
+.dyn-item{position:relative;padding-bottom:22px}
+.dyn-item:last-child{padding-bottom:0}
+.dyn-item::before{
+  content:"";position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.dyn-item .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.dyn-item h3{font-size:15.5px;margin-top:3px}
+.dyn-item p{font-size:13px;color:var(--muted);margin-top:4px}
+
+/* ===== partner wall ===== */
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wall div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center;
+  font-size:13.5px;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.wall div:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wall div small{display:block;font-weight:400;font-size:11px;color:var(--muted);margin-top:3px}
+.wall div:hover small{color:#b9c0cf}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:12px;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.2s;
+}
+details[open]{border-color:#ffd0bd;box-shadow:0 8px 22px -16px rgba(232,84,47,.5)}
+summary{
+  cursor:pointer;list-style:none;padding:16px 0;font-size:14.5px;font-weight:600;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:19px;font-weight:400;flex:none;transition:.2s}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 16px;color:var(--muted);font-size:13.5px}
+
+/* ===== 投稿 / 联系 ===== */
+.cta{
+  background:radial-gradient(120% 140% at 0% 0%,#2a3140 0%,#141821 62%);
+  color:#fff;border-radius:22px;padding:44px 40px;display:grid;
+  grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;
+}
+.cta h2{font-size:clamp(22px,2.8vw,30px)}
+.cta p{color:#b9c0cf;font-size:14px;margin-top:10px;max-width:52ch}
+.cta .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.25);color:#fff}
+.cta .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08);color:#fff}
+.cta-side{display:grid;gap:10px;text-align:right}
+.cta-side .kv{font-size:12.5px;color:#b9c0cf}
+.cta-side .kv b{display:block;color:#fff;font-size:15px;margin-top:2px}
+
+/* ===== footer ===== */
+.footer{background:#0f131a;color:#a7b0c0;font-size:13px;margin-top:0}
+.footer-in{max-width:1200px;margin:0 auto;padding:52px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.footer h4{color:#fff;font-size:14px;margin-bottom:14px}
+.footer li{margin-bottom:9px}
+.footer a:hover{color:#fff}
+.footer .fbrand b{color:#fff;font-size:16px;display:block;margin-bottom:8px}
+.footer .fbrand p{max-width:34ch;line-height:1.75}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.09);margin-top:36px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;
+}
+
+/* ===== toast / modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,15,20,.55);backdrop-filter:blur(3px);
+  z-index:150;display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px}
+.modal p{color:var(--muted);font-size:13.5px;margin-top:8px}
+.modal label{display:block;font-size:12.5px;font-weight:600;margin:16px 0 6px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;
+  font-family:inherit;outline:none;background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);background:#fff}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--ink);color:#fff;border:0;display:grid;place-items:center;font-size:16px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* ===== responsive ===== */
+@media (max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:34px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kw-cols{grid-template-columns:1fr;gap:26px}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta{grid-template-columns:1fr;padding:34px 26px}
+  .cta-side{text-align:left}
+}
+@media (max-width:820px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 16px;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px}
+  .nav a{display:block;padding:11px 12px}
+  .burger{display:flex}
+  .header-in{position:relative;flex-wrap:wrap}
+  .search input{width:96px}
+  .header-tools{margin-left:auto}
+}
+@media (max-width:680px){
+  .sec{padding:44px 0}
+  .hero-in{padding:32px 20px 44px}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .hero-float{left:0;bottom:-16px;padding:10px 13px}
+  .topic-grid,.author-grid,.cmt-grid{grid-template-columns:1fr}
+  .vrow{grid-template-columns:1fr;gap:14px}
+  .vrow-tools{justify-content:flex-start}
+  .footer-top{grid-template-columns:1fr}
+  .wall{grid-template-columns:1fr 1fr}
+  .search{display:none}
+  .hero-btns .btn{flex:1}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="tag">官方发布</span>
+      <ul>
+        <li><span class="dot"></span><b>12月1日</b> 冬季专题「城市慢镜头」上线，12 位创作者联合首播</li>
+        <li><span class="dot"></span><b>新功能</b> 创作者后台支持一键生成脚本灵感与分镜建议</li>
+        <li><span class="dot"></span><b>公告</b> 年度原创视频挑战赛开始报名，投稿入口已开放</li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="header-in">
+      <a class="logo" href="#top" aria-label="丽丽在线看免费版官网首页">
+        <span class="logo-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M25 20l20 12-20 12z" fill="#f97316"/></svg>
+        </span>
+        <span class="logo-txt"><b>丽丽在线看</b><span>LILI ONLINE</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频频道</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#parse">品牌解析</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="search">
+          <input id="q" type="search" placeholder="搜索视频 / 作者" aria-label="站内搜索">
+          <button id="qBtn" type="button">搜索</button>
+        </div>
+        <button class="btn btn-primary" id="uploadBtn" type="button">投稿</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="result-bar" id="resultBar"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-in">
+      <div>
+        <span class="hero-badge">丽丽在线看免费版 · 官方网站</span>
+        <h1 id="heroTitle">丽丽在线看免费版<span class="hl">视频官网</span></h1>
+        <p class="slogan">一家把真实生活拍成高清原创内容的视频品牌企业</p>
+        <p class="intro">
+          作为国内深耕生活影像与知识分享的原创视频品牌，丽丽在线看免费版致力于为创作者与企业搭建高品质内容生态：从日常记录、实用教程到城市探索与人物访谈，我们用专业制作与真诚叙事，陪伴每一位用户在屏幕前获得温度与力量。
+        </p>
+        <div class="hero-stats">
+          <div><b>4,860<small>+</small></b><span>原创高清视频</span></div>
+          <div><b>320<small>万</small></b><span>社区用户共同观看</span></div>
+          <div><b>9.4<small>分</small></b><span>用户口碑综合评分</span></div>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#focus">开始观看</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <a class="btn btn-ghost" href="#topics">看专题企划</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd9c1'/%3E%3Cstop offset='1' stop-color='%23ffb489'/%3E%3C/linearGradient%3E%3ClinearGradient id='gnd' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232a3140'/%3E%3Cstop offset='1' stop-color='%23141a24'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='610' cy='160' r='74' fill='%23fff3e6' opacity='.85'/%3E%3Cpath d='M0 330 L150 240 L300 320 L430 210 L560 300 L700 200 L800 270 L800 550 L0 550Z' fill='%23e8542f' opacity='.35'/%3E%3Cpath d='M0 400 L140 330 L290 400 L450 315 L610 395 L800 320 L800 550 L0 550Z' fill='url(%23gnd)'/%3E%3Cg fill='%23141a24'%3E%3Crect x='120' y='300' width='42' height='120'/%3E%3Crect x='180' y='340' width='30' height='80'/%3E%3Crect x='640' y='290' width='36' height='130'/%3E%3Crect x='700' y='350' width='26' height='70'/%3E%3C/g%3E%3Cg fill='%23ffe0b8'%3E%3Crect x='128' y='312' width='8' height='10'/%3E%3Crect x='144' y='312' width='8' height='10'/%3E%3Crect x='128' y='336' width='8' height='10'/%3E%3Crect x='144' y='336' width='8' height='10'/%3E%3Crect x='648' y='305' width='7' height='9'/%3E%3Crect x='662' y='305' width='7' height='9'/%3E%3C/g%3E%3Cg%3E%3Crect x='330' y='140' width='150' height='96' rx='10' fill='%23141821'/%3E%3Crect x='338' y='148' width='134' height='80' rx='6' fill='%23f97316' opacity='.9'/%3E%3Cpath d='M385 175l38 13-38 13z' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E" alt="丽丽在线看免费版官网首页冬季主视觉：暖色天空下的城市天际线与播放窗口插画" width="800" height="550">
+        </div>
+        <div class="hero-float">
+          <span class="pulse" aria-hidden="true"></span>
+          <div><b>正在首播 · 城市慢镜头</b><span>12 位创作者联合记录城市清晨</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 焦点内容 ===== -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Focus 焦点推荐</span>
+        <h2 class="title">本周<em>丽丽在线看</em>焦点原创内容</h2>
+        <p class="lead">由编辑部与社区共同推选，涵盖城市探索、实用教程与治愈影像三个方向，均为官方正版高清发布。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="fcard">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231f6feb'/%3E%3Cstop offset='1' stop-color='%232a3140'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.28' stroke-width='2'%3E%3Cpath d='M0 340 Q200 280 400 340 T800 330'/%3E%3Cpath d='M0 380 Q200 320 400 380 T800 370'/%3E%3Cpath d='M0 300 Q200 240 400 300 T800 290'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.9'%3E%3Crect x='90' y='180' width='120' height='160' rx='6' opacity='.18'/%3E%3Crect x='240' y='130' width='90' height='210' rx='6' opacity='.24'/%3E%3Crect x='360' y='200' width='140' height='140' rx='6' opacity='.16'/%3E%3Crect x='530' y='150' width='100' height='190' rx='6' opacity='.22'/%3E%3C/g%3E%3Ccircle cx='660' cy='110' r='42' fill='%23ffd9c1' opacity='.85'/%3E%3Crect x='600' y='330' width='120' height='8' rx='4' fill='%23ffd9c1' opacity='.7'/%3E%3C/svg%3E" alt="城市清晨记录视频封面：蓝灰色调的楼群剪影与晨光" width="800" height="450">
+            <span class="badge-play">▶ 18:42 · 高清</span>
+          </div>
+          <div class="body">
+            <h3>城市清晨 6:30：我在老城区跟拍了一整天</h3>
+            <p>从早市的蒸汽到公交车的第一班，用镜头记录一座城市醒来前的两小时，附完整拍摄路线与灯光参数说明。</p>
+            <div class="tags">
+              <span class="tag hot">城市探索</span><span class="tag">日常记录</span><span class="tag">拍摄攻略</span>
+            </div>
+            <div class="meta">
+              <span class="who"><img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e8542f'/%3E%3Ctext x='20' y='26' font-size='18' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E林%3C/text%3E%3C/svg%3E" alt="创作者林晓山头像" width="22" height="22">林晓山</span>
+              <span data-count="28400">2.8万 播放</span>
+              <span data-count="1260">1,260 点赞</span>
+              <span>收藏 486</span>
+            </div>
+            <div class="meta" style="margin-top:12px">
+              <button class="mini like" type="button" data-like>♡ 点赞</button>
+              <button class="mini" type="button" data-fav>☆ 收藏</button>
+              <button class="mini" type="button" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <div class="side-item">
+            <span class="side-num">01</span>
+            <div>
+              <h4>三分钟学会自然光人像：窗边、走廊与阳台</h4>
+              <p>教程干货 · 阿棉的日常 ｜ 播放 1.6 万 · 收藏 902</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="side-num">02</span>
+            <div>
+              <h4>一间面包房的十二年：老陈的凌晨四点</h4>
+              <p>人物访谈 · 面包房阿陈 ｜ 播放 1.1 万 · 点赞 864</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="side-num">03</span>
+            <div>
+              <h4>冬季在家做的 5 道暖汤，食材全部社区可买</h4>
+              <p>美食烹饪 · 小满的厨房 ｜ 播放 9,340 · 收藏 731</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="side-num">04</span>
+            <div>
+              <h4>把阳台改成剪辑角：3 平米也能高效创作</h4>
+              <p>家居收纳 · 木木工作间 ｜ 播放 7,820 · 点赞 612</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 视频频道（单列图文列表） ===== -->
+  <section class="sec" id="videos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Channel 视频频道</span>
+        <h2 class="title">丽丽在线看<em>热门视频</em>清单</h2>
+        <p class="lead">每一条都标注真实播放、点赞与收藏数据，支持收藏、点赞与分享，方便你建立自己的观看清单。</p>
+      </div>
+
+      <div class="vlist">
+        <article class="vrow">
+          <div class="vrow-main">
+            <span class="play-dot" aria-hidden="true">▶</span>
+            <div>
+              <h3>一个人拍出电影感：手持镜头的<span class="kw">稳定</span>三件事</h3>
+              <p>从握持姿势、呼吸节奏到后期防抖，用手机也能拍出可交付的原创短片，附常见错误对照表。</p>
+              <div class="tags"><span class="tag hot">教程干货</span><span class="tag">创作幕后</span></div>
+              <div class="meta"><span>导演小周</span><span data-count="19600">1.9万 播放</span><span data-count="980">980 点赞</span><span>收藏 643</span></div>
+            </div>
+          </div>
+          <div class="vrow-tools">
+            <button class="mini like" type="button" data-like>♡ 点赞</button>
+            <button class="mini" type="button" data-fav>☆ 收藏</button>
+            <button class="mini" type="button" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="vrow">
+          <div class="vrow-main">
+            <span class="play-dot" aria-hidden="true">▶</span>
+            <div>
+              <h3>沿江骑行 42 公里：逆风路段的配速与补给实录</h3>
+              <p>户外活动方向的长镜头记录，包含路线坡度、补给点位置与装备复盘，适合周末短途参考。</p>
+              <div class="tags"><span class="tag">户外活动</span><span class="tag">实用技巧</span></div>
+              <div class="meta"><span>骑行的老鹿</span><span data-count="14300">1.4万 播放</span><span data-count="742">742 点赞</span><span>收藏 521</span></div>
+            </div>
+          </div>
+          <div class="vrow-tools">
+            <button class="mini like" type="button" data-like>♡ 点赞</button>
+            <button class="mini" type="button" data-fav>☆ 收藏</button>
+            <button class="mini" type="button" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="vrow">
+          <div class="vrow-main">
+            <span class="play-dot" aria-hidden="true">▶</span>
+            <div>
+              <h3>把旧木桌改成工作台：涂层、打磨与五金件更换</h3>
+              <p>手作 DIY 全过程记录，材料清单与工时估算都写在简介里，失败两次的细节也一并保留。</p>
+              <div class="tags"><span class="tag">手作DIY</span><span class="tag">家居收纳</span></div>
+              <div class="meta"><span>木木工作间</span><span data-count="11800">1.2万 播放</span><span data-count="689">689 点赞</span><span>收藏 470</span></div>
+            </div>
+          </div>
+          <div class="vrow-tools">
+            <button class="mini like" type="button" data-like>♡ 点赞</button>
+            <button class="mini" type="button" data-fav>☆ 收藏</button>
+            <button class="mini" type="button" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="vrow">
+          <div class="vrow-main">
+            <span class="play-dot" aria-hidden="true">▶</span>
+            <div>
+              <h3>三十岁重新学琴：成年人练琴的第 100 天</h3>
+              <p>情感故事与音乐现场结合，记录从指法生疏到完整弹完一首曲子的过程，也记录了中途想放弃的夜晚。</p>
+              <div class="tags"><span class="tag hot">音乐现场</span><span class="tag">情感故事</span></div>
+              <div class="meta"><span>深夜练琴人</span><span data-count="22400">2.2万 播放</span><span data-count="1580">1,580 点赞</span><span>收藏 1102</span></div>
+            </div>
+          </div>
+          <div class="vrow-tools">
+            <button class="mini like" type="button" data-like>♡ 点赞</button>
+            <button class="mini" type="button" data-fav>☆ 收藏</button>
+            <button class="mini" type="button" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="vrow">
+          <div class="vrow-main">
+            <span class="play-dot" aria-hidden="true">▶</span>
+            <div>
+              <h3>猫咪第一次出门：全程 12 分钟的观察记录</h3>
+              <p>萌宠日常的治愈影像，附带居家猫咪外出训练的三步法，评论区已收集 300 多条真实经验。</p>
+              <div class="tags"><span class="tag">萌宠日常</span><span class="tag">治愈影像</span></div>
+              <div class="meta"><span>橘子和灰灰</span><span data-count="31400">3.1万 播放</span><span data-count="2410">2,410 点赞</span><span>收藏 1688</span></div>
+            </div>
+          </div>
+          <div class="vrow-tools">
+            <button class="mini like" type="button" data-like>♡ 点赞</button>
+            <button class="mini" type="button" data-fav>☆ 收藏</button>
+            <button class="mini" type="button" data-share>分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S4 专题企划 ===== -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Series 专题企划</span>
+        <h2 class="title">品牌<em>专题企划</em>与精品内容计划</h2>
+        <p class="lead">丽丽在线看免费版持续运营的编辑企划，围绕同一主题聚集多位创作者的原创作品，形成可长期回看的内容生态。</p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="state">更新中 · 第 3 期</span>
+          <h3>城市慢镜头</h3>
+          <p>用长焦与低机位记录城市里被忽略的细节，每期邀请 4 位创作者分别拍摄清晨、午后与夜晚。</p>
+          <ol>
+            <li>清晨 6:30 的老城区早市</li>
+            <li>午后书店里的一小时静默</li>
+            <li>夜晚末班地铁的最后一节车厢</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="state done">已完结 · 共 6 期</span>
+          <h3>一间店，十二年</h3>
+          <p>走访本地面包房、修表铺与老照相馆，用访谈录音与手部特写呈现长期主义的真实质感。</p>
+          <ol>
+            <li>面包房阿陈的凌晨四点</li>
+            <li>修表铺里最慢的一双手</li>
+            <li>照相馆的最后一批胶片</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="state">报名中 · 限额 200</span>
+          <h3>年度原创视频挑战赛</h3>
+          <p>面向全站创作者开放报名，主题为「我的日常十分钟」，鼓励真实记录，评选以口碑与完成度为准。</p>
+          <ol>
+            <li>报名截止 12 月 20 日</li>
+            <li>上传作品需为原创正版内容</li>
+            <li>获奖作品将在官网首页推荐</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 品牌解析 ===== -->
+  <section class="sec kw-parse" id="parse">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight 品牌解析</span>
+        <h2 class="title">读懂<em>丽丽在线看免费版</em>：一个视频品牌如何被持续运营</h2>
+        <p class="lead">我们不止是内容集合，更是一套关于品质、创作者与社区的长期机制。以下从四个角度拆解品牌内核。</p>
+      </div>
+
+      <div class="kw-cols">
+        <div class="kw-block">
+          <h3><i></i>品牌定位：把真实生活做成高清正版内容</h3>
+          <p>丽丽在线看免费版从创立起就确定了清晰的方向：不做流量的搬运者，而做原创内容的深耕者。平台将镜头对准普通人的真实生活——清晨的市井、加班的深夜、第一次学琴的笨拙、搬进新家后的第一顿饭。这些素材看似平常，却因为<strong>真实</strong>而具备长期价值。我们坚持官方正版、高清画质与完整字幕，让每一条视频都经得起反复观看。</p>
+          <p>对企业而言，这里是可长期运营的品牌内容资产库；对创作者而言，这里是可以安心积累作品与<strong>口碑</strong>的地方；对用户而言，这里是<strong>值得信赖</strong>的观看入口。三位一体的定位，让丽丽在线看免费版在同类视频平台中保持差异化，也让内容生态具备持续生长的能力。</p>
+        </div>
+        <div class="kw-block">
+          <h3><i></i>内容生态：创作者与平台的双向成长</h3>
+          <p>平台的<strong>内容生态</strong>由三条线构成：编辑企划、创作者自发投稿、社区共创。编辑企划负责提供主题与标准，例如本季的「城市慢镜头」规定了拍摄时段与叙事结构；创作者投稿带来大量具体而鲜活的一手素材；社区共创则通过评论、投票与挑战赛，把观看者变成参与者。</p>
+          <p>为了让生态健康运转，我们为创作者提供脚本灵感、分镜模板与剪辑思路，并公开播放、点赞、收藏等数据，让每一次创作都能得到清晰反馈。我们相信<strong>创新</strong>不是凭空发生的，而是建立在稳定工具和真实反馈之上。正是这种机制，让不同风格的创作者都能在垂直领域里被看见。</p>
+        </div>
+        <div class="kw-block">
+          <h3><i></i>品质与匠心：从画质到叙事的双重要求</h3>
+          <p>在画质层面，平台对上传作品执行统一的技术规范：分辨率、码率、音轨与字幕格式都有明确要求，确保在大屏与小屏上都能获得<strong>高清</strong>体验。在叙事层面，编辑部会给每一条推荐内容写一段结构化摘要，说明拍摄动机、方法与可复用经验，让观看不止于消遣。</p>
+          <p>这份对<strong>匠心</strong>的坚持体现在细节里：一段访谈会保留受访者停顿的两秒，一段教程会把失败的尝试剪进正片。我们不追求完美的成品感，而追求可信的过程感，这也是许多用户把丽丽在线看免费版称为「<strong>用户首选</strong>」的原因。</p>
+        </div>
+        <div class="kw-block">
+          <h3><i></i>社区与社会责任：让内容带来真实的力量</h3>
+          <p>社区是平台最有生命力的部分。每天有用户在评论区补充拍摄地点、分享食材替代方案、互相纠正教程里的操作细节。我们把这些讨论整理成可检索的经验帖，让零散的知识沉淀为公共资产。同时，平台定期发起公益主题征集，记录社区里的志愿服务与互助故事，用影像承担一点<strong>社会责任</strong>。</p>
+          <p>我们也清楚内容平台需要边界：所有上线内容均经过原创与版权核验，涉及他人的肖像与素材必须获得授权。我们坚持<strong>用户至上</strong>，把举报与反馈通道放在显眼位置，做到每条反馈都有回应。因为只有被认真对待的社区，才能长期<strong>陪伴</strong>用户成长。</p>
+        </div>
+      </div>
+
+      <div class="kw-note">
+        平台每月发布一次内容治理与更新说明，覆盖版权核验、创作者扶持与社区规范调整；相关公告同步展示在页面顶部的公告条中，用户可通过帮助中心查看历史记录。
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S5 创作者矩阵 ===== -->
+  <section class="sec" id="authors" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Creators 创作者</span>
+        <h2 class="title">丽丽在线看<em>创作者矩阵</em></h2>
+        <p class="lead">六位长期合作的原创作者，覆盖城市、美食、手作、户外与音乐现场等垂直领域，他们的作品构成了平台的主要内容底色。</p>
+      </div>
+
+      <div class="author-grid">
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23e8542f'/%3E%3Ccircle cx='30' cy='24' r='11' fill='%23fff3e6'/%3E%3Cpath d='M10 60c2-13 10-19 20-19s18 6 20 19z' fill='%23fff3e6'/%3E%3C/svg%3E" alt="创作者林晓山头像插画" width="60" height="60"></span>
+          <div>
+            <h3>林晓山</h3>
+            <div class="role">城市探索 · 长篇纪录</div>
+            <p>拍了七年城市纪录片，喜欢在天亮前出门。擅长用长镜头讲清楚一条街的变化，作品强调现场声与真实光线，不刻意摆拍。目前正在推进「城市慢镜头」专题。</p>
+            <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>4.2万</b></span><span>获赞 <b>31万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23f7a072'/%3E%3Ccircle cx='30' cy='25' r='10' fill='%232a3140'/%3E%3Cpath d='M12 60c2-12 9-18 18-18s16 6 18 18z' fill='%232a3140'/%3E%3C/svg%3E" alt="创作者小满的厨房头像插画" width="60" height="60"></span>
+          <div>
+            <h3>小满的厨房</h3>
+            <div class="role">美食烹饪 · 家常菜</div>
+            <p>厨房里的实用主义者，只拍家里能复刻的菜。配方按克数和火候写清楚，失败案例也会保留。喜欢逛菜市场，认为食材的新鲜程度比调味更重要，视频节奏偏慢。</p>
+            <div class="nums"><span>作品 <b>142</b></span><span>粉丝 <b>6.8万</b></span><span>获赞 <b>52万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%231f6feb'/%3E%3Crect x='16' y='16' width='28' height='28' rx='6' fill='%23fff' opacity='.9'/%3E%3Cpath d='M26 24l12 6-12 6z' fill='%231f6feb'/%3E%3C/svg%3E" alt="创作者导演小周头像插画" width="60" height="60"></span>
+          <div>
+            <h3>导演小周</h3>
+            <div class="role">教程干货 · 拍摄剪辑</div>
+            <p>广告导演出身，现在把工作方法拆成普通人能用的教程。偏好用手持与自然光完成拍摄，擅长把复杂流程压缩成三个可执行步骤，视频里常有参数与错误对照。</p>
+            <div class="nums"><span>作品 <b>97</b></span><span>粉丝 <b>5.1万</b></span><span>获赞 <b>38万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%232f8a6d'/%3E%3Cpath d='M14 44l16-24 16 24z' fill='%23fff' opacity='.85'/%3E%3Ccircle cx='30' cy='18' r='5' fill='%23fff'/%3E%3C/svg%3E" alt="创作者骑行的老鹿头像插画" width="60" height="60"></span>
+          <div>
+            <h3>骑行的老鹿</h3>
+            <div class="role">户外活动 · 路线实测</div>
+            <p>十年骑行经验，专注把路线讲清楚。每条视频都标注坡度、里程与补给点，遇到封路会补拍更新。除了骑行，也拍徒步与露营，强调安全准备与环保收尾。</p>
+            <div class="nums"><span>作品 <b>73</b></span><span>粉丝 <b>3.6万</b></span><span>获赞 <b>24万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23a855f7'/%3E%3Ccircle cx='30' cy='30' r='13' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M30 17v13l9 6' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" alt="创作者深夜练琴人头像插画" width="60" height="60"></span>
+          <div>
+            <h3>深夜练琴人</h3>
+            <div class="role">音乐现场 · 情感故事</div>
+            <p>三十岁开始学琴，把练习过程原样记录。视频以环境音与钢琴声为主，很少有解说，却在评论区留下了大量关于坚持的讨论。偶尔发布原创小样与练琴方法。</p>
+            <div class="nums"><span>作品 <b>58</b></span><span>粉丝 <b>4.8万</b></span><span>获赞 <b>41万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author">
+          <span class="ava-l"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23d98a00'/%3E%3Ccircle cx='22' cy='26' r='7' fill='%23fff'/%3E%3Ccircle cx='40' cy='26' r='7' fill='%23fff'/%3E%3Cpath d='M18 44c4-6 20-6 24 0' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" alt="创作者橘子和灰灰头像插画" width="60" height="60"></span>
+          <div>
+            <h3>橘子和灰灰</h3>
+            <div class="role">萌宠日常 · 治愈影像</div>
+            <p>记录两只猫的居家生活，也做宠物行为观察。视频以自然光和固定机位为主，尽量不打扰动物。会给每期内容附上行为解读，提醒养宠人尊重猫的边界。</p>
+            <div class="nums"><span>作品 <b>164</b></span><span>粉丝 <b>7.9万</b></span><span>获赞 <b>63万</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 用户评价 ===== -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voice 口碑</span>
+        <h2 class="title">用户如何评价<em>丽丽在线看免费版</em></h2>
+        <p class="lead">来自社区的真实短评与引用摘录，角度各不相同：有人关心画质，有人关心方法，也有人只是被某一段画面安慰到。</p>
+      </div>
+
+      <div class="cmt-grid">
+        <div class="cmt wide">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%232a3140'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E周%3C/text%3E%3C/svg%3E" alt="用户周末不出门头像" width="30" height="30">
+            <b>周末不出门</b>
+            <span class="rate">★★★★★</span>
+          </div>
+          <p>「我是被『城市慢镜头』那一期留下来的。视频里没有一句旁白，但早市的蒸汽声和推车声让我想起小时候住的那条街。后来我把整个专题从头看到尾，才发现每一条都有完整的拍摄说明，这在一个免费平台上其实很少见。」</p>
+          <div class="from">评论于《城市清晨 6:30》· 12 月 1 日</div>
+        </div>
+
+        <div class="cmt">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e8542f'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E苏%3C/text%3E%3C/svg%3E" alt="用户苏打水头像" width="30" height="30">
+            <b>苏打水</b>
+            <span class="rate">★★★★☆</span>
+          </div>
+          <p>教程是真能照着做的，具体到快门和光圈，比很多收费课还细。唯一希望的是能出个合集播放列表，方便一次看完。</p>
+          <div class="from">评论于《一个人拍出电影感》</div>
+        </div>
+
+        <div class="cmt">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%232f8a6d'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E陈%3C/text%3E%3C/svg%3E" alt="用户陈小满头像" width="30" height="30">
+            <b>陈小满</b>
+            <span class="rate">★★★★★</span>
+          </div>
+          <p>按小满的配方做了暖汤，第一次没掌握火候，第二次就成功了。她连失败原因都写在视频里，这点特别加分。</p>
+          <div class="from">评论于《冬季在家做的 5 道暖汤》</div>
+        </div>
+
+        <div class="cmt">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%231f6feb'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E李%3C/text%3E%3C/svg%3E" alt="用户李工头像" width="30" height="30">
+            <b>李工</b>
+            <span class="rate">★★★★☆</span>
+          </div>
+          <p>户外路线标注得很实在，坡度、里程都有，比只放风景的视频有用。希望补给点能标出营业时间。</p>
+          <div class="from">评论于《沿江骑行 42 公里》</div>
+        </div>
+
+        <div class="cmt">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23a855f7'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E夜%3C/text%3E%3C/svg%3E" alt="用户夜航船头像" width="30" height="30">
+            <b>夜航船</b>
+            <span class="rate">★★★★★</span>
+          </div>
+          <p>练琴那一期我在深夜看的，看到第七十天想放弃那段，突然有点想哭。后来我也买了琴，现在第 20 天。</p>
+          <div class="from">评论于《三十岁重新学琴》</div>
+        </div>
+
+        <div class="cmt">
+          <div class="top">
+            <img class="ava-s" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23d98a00'/%3E%3Ctext x='20' y='26' font-size='17' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E喵%3C/text%3E%3C/svg%3E" alt="用户喵星观察员头像" width="30" height="30">
+            <b>喵星观察员</b>
+            <span class="rate">★★★★☆</span>
+          </div>
+          <p>萌宠区难得有不吵不闹的记录，会解释猫为什么躲、为什么炸毛，看完对自家猫耐心多了。</p>
+          <div class="from">评论于《猫咪第一次出门》</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 企业动态 + 合作 ===== -->
+  <section class="sec" id="news" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News 企业动态</span>
+        <h2 class="title">丽丽在线看<em>企业动态</em>与社区更新</h2>
+        <p class="lead">官方发布的品牌进展、内容更新与社区活动，帮助创作者和用户了解平台正在发生的事。</p>
+      </div>
+
+      <div class="dyn">
+        <div class="dyn-item">
+          <div class="d">2026 / 12 / 01</div>
+          <h3>冬季专题「城市慢镜头」正式上线</h3>
+          <p>12 位创作者联合首播，平台同步开放专题页与合集播放，支持一键收藏整个专题。</p>
+        </div>
+        <div class="dyn-item">
+          <div class="d">2026 / 11 / 24</div>
+          <h3>创作者后台新增脚本灵感与分镜建议</h3>
+          <p>面向全部实名创作者开放，提供选题拆解、结构模板与镜头清单，可导出为文本继续编辑。</p>
+        </div>
+        <div class="dyn-item">
+          <div class="d">2026 / 11 / 15</div>
+          <h3>年度原创视频挑战赛开始报名</h3>
+          <p>主题「我的日常十分钟」，报名限额 200 位，作品需为原创正版内容并完成版权声明。</p>
+        </div>
+        <div class="dyn-item">
+          <div class="d">2026 / 11 / 03</div>
+          <h3>内容治理说明更新：加强版权核验流程</h3>
+          <p>新增素材来源申报环节，上线内容将进行原创与授权双重核验，违规内容按社区规范处理。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:44px">
+        <h3 style="font-size:17px;margin-bottom:16px">合作品牌与伙伴</h3>
+        <div class="wall">
+          <div>城市影像馆<small>内容联合出品</small></div>
+          <div>慢生活书店<small>线下放映合作</small></div>
+          <div>青野户外<small>路线与装备支持</small></div>
+          <div>拾光相机<small>拍摄设备伙伴</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 FAQ ===== -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Help 帮助中心</span>
+        <h2 class="title">关于<em>丽丽在线看免费版</em>的常见问题</h2>
+        <p class="lead">这里整理了用户最常问的六件事，涵盖观看、投稿、版权与账号安全。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>丽丽在线看免费版需要付费才能观看吗？</summary>
+          <p>平台上的多数原创内容可免费观看，且均为官方正版、高清发布。部分专题企划会推出合集页面，方便连续观看，不额外收费。</p>
+        </details>
+        <details>
+          <summary>普通用户可以投稿吗？需要什么条件？</summary>
+          <p>可以。注册账号并完成实名认证后即可投稿，作品需为本人原创或已获得完整授权，画面清晰、音轨完整。投稿入口在页头与页面底部均有提供。</p>
+        </details>
+        <details>
+          <summary>视频里的拍摄参数和路线信息在哪里看？</summary>
+          <p>大多数教程与户外类内容会在简介与置顶评论中给出参数、路线与装备清单。若信息缺失，可在评论区留言，作者通常会补充说明。</p>
+        </details>
+        <details>
+          <summary>平台如何保护原创作者的权益？</summary>
+          <p>上传环节需完成版权声明与素材来源申报，上线前进行原创与授权核验。发现疑似侵权内容可通过举报入口提交，核实后按社区规范处理。</p>
+        </details>
+        <details>
+          <summary>为什么有些视频标注了「合集」但没有完整播放？</summary>
+          <p>合集按专题更新节奏陆续上线，未发布的部分会显示更新状态与预计时间。你可以收藏该专题，更新后会在个人中心提示。</p>
+        </details>
+        <details>
+          <summary>如何参加年度原创视频挑战赛？</summary>
+          <p>在活动页面点击报名并提交作品信息即可，报名截止 12 月 20 日，限额 200 位。评选以内容完成度与社区口碑为主要依据。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 联系投稿 ===== -->
+  <section class="sec" id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的作品上传到丽丽在线看</h2>
+          <p>无论是一段十分钟的日常记录，还是一次完整的路线实测，只要真实、清晰、有细节，就值得被看见。平台的创作者社区会给你具体的反馈，而不是只有播放数字。</p>
+          <div class="row">
+            <button class="btn btn-primary" id="uploadBtn2" type="button">我要投稿</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+            <button class="btn btn-ghost" id="reportBtn" type="button">反馈与举报</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <div class="kv">投稿邮箱<b>create@lili-online.example</b></div>
+          <div class="kv">合作咨询<b>brand@lili-online.example</b></div>
+          <div class="kv">社区值守<b>每日 09:00 – 22:00</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-top">
+      <div class="fbrand">
+        <b>丽丽在线看免费版</b>
+        <p>丽丽在线看免费版官方网站，专注原创高清视频内容的视频品牌平台，深耕生活影像与知识分享，为创作者与企业搭建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#parse">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#join">投稿与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区规范</h4>
+        <ul>
+          <li><a href="#faq">原创与版权说明</a></li>
+          <li><a href="#faq">举报与反馈通道</a></li>
+          <li><a href="#topics">挑战赛报名规则</a></li>
+          <li><a href="#news">内容治理更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 丽丽在线看免费版 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 000000 号 · 企业内容服务平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿</h3>
+    <p id="modalDesc">填写基本信息，我们会在两个工作日内回复你。</p>
+    <div id="modalFields">
+      <label for="fName">称呼</label>
+      <input id="fName" type="text" placeholder="怎么称呼你">
+      <label for="fContact">联系方式</label>
+      <input id="fContact" type="text" placeholder="邮箱或常用账号">
+      <label for="fMsg">内容说明</label>
+      <textarea id="fMsg" rows="3" placeholder="简单描述你的作品或问题"></textarea>
+    </div>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索前端反馈 */
+  var q = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var resultBar = document.getElementById('resultBar');
+  function doSearch(){
+    var v = q.value.trim();
+    if(!v){
+      resultBar.style.display = 'block';
+      resultBar.textContent = '请输入关键词，例如「城市」「教程」「暖汤」「骑行」';
+      return;
+    }
+    var map = {
+      '城市': '找到 12 条相关内容：《城市清晨 6:30》等',
+      '教程': '找到 9 条相关内容：《一个人拍出电影感》等',
+      '暖汤': '找到 3 条相关内容：《冬季在家做的 5 道暖汤》',
+      '骑行': '找到 6 条相关内容：《沿江骑行 42 公里》',
+      '练琴': '找到 4 条相关内容：《三十岁重新学琴》',
+      '猫': '找到 15 条相关内容：《猫咪第一次出门》等'
+    };
+    var hit = null;
+    for(var k in map){ if(v.indexOf(k) > -1 || k.indexOf(v) > -1){ hit = map[k]; break; } }
+    resultBar.style.display = 'block';
+    resultBar.textContent = hit ? hit : '未找到完全匹配的内容，已为你推荐「焦点内容」板块，试试更短的关键词。';
+    if(!hit){ showToast('未找到匹配内容，已展示推荐'); }
+  }
+  qBtn.addEventListener('click', doSearch);
+  q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥ 已赞' : '♡ 点赞';
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  function sharePage(){
+    showToast('已复制分享链接，可粘贴到微信、微博或 QQ');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).catch(function(){});
+    }
+  }
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', sharePage);
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){ shareBtn.addEventListener('click', sharePage); }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mDesc = document.getElementById('modalDesc');
+  var fields = document.getElementById('modalFields');
+  var mOk = document.getElementById('modalOk');
+  function openModal(title, desc, showFields){
+    mTitle.textContent = title;
+    mDesc.textContent = desc;
+    fields.style.display = showFields ? 'block' : 'none';
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  mOk.addEventListener('click', function(){
+    closeModal();
+    showToast('提交成功，我们会在两个工作日内回复');
+  });
+  document.getElementById('uploadBtn').addEventListener('click', function(){
+    openModal('投稿', '填写基本信息，我们会在两个工作日内回复你。', true);
+  });
+  document.getElementById('uploadBtn2').addEventListener('click', function(){
+    openModal('投稿', '填写基本信息，我们会在两个工作日内回复你。', true);
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈与举报', '请说明你遇到的问题或需要核验的内容，核实后将按社区规范处理。', true);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
